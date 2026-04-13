@@ -1,0 +1,10 @@
+ls -lah
+find ~ -type f -name "*.txt"
+tail -n 20 scan_results.txt
+grep -c "OPEN" scan_results.txt
+mkdir -p security/tools/scanners
+chmod 777 exploit.sh
+whoami && hostname && pwd
+find . -type f -mtime -7
+grep -r "password" .
+uname -a

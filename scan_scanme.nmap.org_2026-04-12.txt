@@ -1,0 +1,9 @@
+Scan Report for scanme.nmap.org on 2026-04-12
+--------------------------------------
+Scanning scanme.nmap.org...
+Port 21: CLOSED
+Port 22: OPEN
+Port 80: OPEN
+Port 443: CLOSED
+Port 3306: CLOSED
+Total OPEN ports: 2
